@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Employee Status";
+}
+
+<h2>Employee Status</h2>
+<p>Current HTTP Method: <strong>@ViewBag.MethodUsed</strong></p>
+
+<form asp-action="Status" method="post">
+    <button type="submit">Send POST Request</button>
+</form>

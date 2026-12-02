@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+<ul>
+    <li><strong>User:</strong> @ViewBag.EmployeeName</li>
+    <li><strong>Base Salary:</strong> @ViewBag.Salary.ToString("N2")</li>
+    <li><strong>Calculated Bonus:</strong> @ViewBag.Bonus.ToString("N2")</li>
+</ul>

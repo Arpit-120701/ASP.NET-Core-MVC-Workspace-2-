@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|d:\\dac\\practise_august26\\dot-net practise\\assignment2\\employeeportalapp\\employeeportalapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|solutionrelative:employeeportalapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|d:\\dac\\practise_august26\\dot-net practise\\assignment2\\employeeportalapp\\employeeportalapp\\views\\account\\employeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|solutionrelative:employeeportalapp\\views\\account\\employeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|d:\\dac\\practise_august26\\dot-net practise\\assignment2\\employeeportalapp\\employeeportalapp\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|solutionrelative:employeeportalapp\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|d:\\dac\\practise_august26\\dot-net practise\\assignment2\\employeeportalapp\\employeeportalapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|solutionrelative:employeeportalapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|d:\\dac\\practise_august26\\dot-net practise\\assignment2\\employeeportalapp\\employeeportalapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1C6C08A-28E9-4824-B28D-766C78C66E5E}|EmployeePortalApp\\EmployeePortalApp.csproj|solutionrelative:employeeportalapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortalApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "EmployeePortalApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T09:32:10.245Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeDetails.cshtml",
+              "DocumentMoniker": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Views\\Account\\EmployeeDetails.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortalApp\\Views\\Account\\EmployeeDetails.cshtml",
+              "ToolTip": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Views\\Account\\EmployeeDetails.cshtml",
+              "RelativeToolTip": "EmployeePortalApp\\Views\\Account\\EmployeeDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T09:31:41.974Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeePortalApp\\Views\\Account\\Index.cshtml",
+              "ToolTip": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "EmployeePortalApp\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T09:30:28.638Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeePortalApp\\Program.cs",
+              "ToolTip": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Program.cs",
+              "RelativeToolTip": "EmployeePortalApp\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:26:26.098Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EmployeePortalApp\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\DAC\\Practise_August26\\DOT-NET practise\\Assignment2\\EmployeePortalApp\\EmployeePortalApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EmployeePortalApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:26:07.591Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
